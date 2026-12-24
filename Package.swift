@@ -124,17 +124,9 @@ Target.target(
             targets: ["PVFreeDOGameCore"]),
     ],
     dependencies: [
-        .package(path: "../../PVCoreBridge"),
-        .package(path: "../../PVCoreObjCBridge"),
+        .package(url: "https://github.com/Provenance-Emu/PVCoreSDK.git", revision: "c8827ef51ee4b3df2b13f8457a27ebc148b11dc3"),
         .package(url: "https://github.com/Provenance-Emu/PVPlists.git", exact: "1.0.0"),
-        .package(path: "../../PVEmulatorCore"),
-        .package(path: "../../PVSupport"),
-        .package(path: "../../PVAudio"),
         .package(url: "https://github.com/Provenance-Emu/PVLogging.git", .upToNextMinor(from: "1.0.1")),
-        .package(path: "../../PVObjCUtils"),
-        .package(name: "PVPrimitives", path: "../../PVPrimitives/"),
-        .package(path: "../../PVRcheevos"),
-        .package(name: "PVRcheevosBridge", path: "../../PVRcheevosBridge"),
 
         .package(url: "https://github.com/Provenance-Emu/SwiftGenPlugin.git", from: "1.1.3"),
         .package(url: "https://github.com/OlehKulykov/PLzmaSDK.git",
@@ -147,18 +139,18 @@ Target.target(
         .target(
             name: "PVFreeDOGameCore",
             dependencies: [
-                "PVEmulatorCore",
-                "PVCoreBridge",
-                "PVCoreObjCBridge",
+                .product(name: "PVEmulatorCore", package: "PVCoreSDK"),
+                .product(name: "PVCoreBridge", package: "PVCoreSDK"),
+                .product(name: "PVCoreObjCBridge", package: "PVCoreSDK"),
                 "PVLogging",
-                "PVAudio",
-                "PVSupport",
-                "PVPrimitives",
+                .product(name: "PVAudio", package: "PVCoreSDK"),
+                .product(name: "PVSupport", package: "PVCoreSDK"),
+                .product(name: "PVPrimitives", package: "PVCoreSDK"),
                 "libfreedo",
                 "PVFreeDOGameCoreBridge",
                 "PVFreeDOGameCoreOptions",
-                .product(name: "PVRcheevos", package: "PVRcheevos"),
-                .product(name: "PVRcheevosBridge", package: "PVRcheevosBridge"),
+                .product(name: "PVRcheevos", package: "PVCoreSDK"),
+                .product(name: "PVRcheevosBridge", package: "PVCoreSDK"),
             ],
             resources: [
                 .process("Resources/Core.plist")
@@ -190,12 +182,12 @@ Target.target(
             dependencies: [
                 "libfreedo",
                 "PV4DO_libchdr",
-                "PVEmulatorCore",
-                "PVCoreBridge",
-                "PVCoreObjCBridge",
-                "PVSupport",
+                .product(name: "PVEmulatorCore", package: "PVCoreSDK"),
+                .product(name: "PVCoreBridge", package: "PVCoreSDK"),
+                .product(name: "PVCoreObjCBridge", package: "PVCoreSDK"),
+                .product(name: "PVSupport", package: "PVCoreSDK"),
                 "PVPlists",
-                "PVObjCUtils",
+                .product(name: "PVObjCUtils", package: "PVCoreSDK"),
                 "PVFreeDOGameCoreOptions"
             ],
             cSettings: [
@@ -213,10 +205,10 @@ Target.target(
         .target(
             name: "PVFreeDOGameCoreOptions",
             dependencies: [
-                "PVEmulatorCore",
-                "PVCoreBridge",
+                .product(name: "PVEmulatorCore", package: "PVCoreSDK"),
+                .product(name: "PVCoreBridge", package: "PVCoreSDK"),
                 "PVLogging",
-                "PVSupport",
+                .product(name: "PVSupport", package: "PVCoreSDK"),
                 "libfreedo",
             ],
             swiftSettings: [
@@ -284,8 +276,8 @@ Target.target(
                 "PVFreeDOGameCore",
                 "PVFreeDOGameCoreBridge",
                 "libfreedo",
-                "PVCoreBridge",
-                "PVEmulatorCore"
+                .product(name: "PVCoreBridge", package: "PVCoreSDK"),
+                .product(name: "PVEmulatorCore", package: "PVCoreSDK")
             ],
             resources: [
                 .copy("Resources/3DO 240p Calibration Suite V1C.iso")
