@@ -1,5 +1,5 @@
 {
-  "originHash" : "0c1a3ac81cc3dd00e803879ca2503440d46f4e4f50e9d179fce0c466ded211b5",
+  "originHash" : "76784fb4678f7303b13ce4906f0ed03158466e53b8a0fcf8190c97903354f303",
   "pins" : [
     {
       "identity" : "defaults",
@@ -44,15 +44,6 @@
       "state" : {
         "revision" : "88015b9ec48ee7b29b28f192b0782d7bfcb62550",
         "version" : "1.0.1"
-      }
-    },
-    {
-      "identity" : "pvnetplay",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/Provenance-Emu/PVNetplay.git",
-      "state" : {
-        "revision" : "526e302f84be77986896e9fe33fd92693da2b5fe",
-        "version" : "1.0.0"
       }
     },
     {
