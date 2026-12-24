@@ -1,5 +1,5 @@
 {
-  "originHash" : "a942ace10de2209a0288da00e3812ef7a4b017b5d1e1e64e0563859cad7c4ba6",
+  "originHash" : "0c1a3ac81cc3dd00e803879ca2503440d46f4e4f50e9d179fce0c466ded211b5",
   "pins" : [
     {
       "identity" : "defaults",
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Provenance-Emu/GamepadKit.git",
       "state" : {
-        "revision" : "c69213d802e7582f44ce077f16baee23f4fd155f",
-        "version" : "0.4.0"
+        "revision" : "eac85db421185b14dec955fb0c8b35723306358e",
+        "version" : "0.4.2"
       }
     },
     {
@@ -33,8 +33,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Provenance-Emu/PVHashing.git",
       "state" : {
-        "revision" : "cb0810079ce8cec4a4c46743ac5e64a4a8c04d42",
-        "version" : "1.0.0"
+        "revision" : "b2379bf52a50255961c7e549b5896507f41a7bc1",
+        "version" : "1.0.1"
       }
     },
     {
@@ -47,12 +47,39 @@
       }
     },
     {
+      "identity" : "pvnetplay",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Provenance-Emu/PVNetplay.git",
+      "state" : {
+        "revision" : "526e302f84be77986896e9fe33fd92693da2b5fe",
+        "version" : "1.0.0"
+      }
+    },
+    {
+      "identity" : "pvplists",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Provenance-Emu/PVPlists.git",
+      "state" : {
+        "revision" : "c61b13c1dcffda4e6c89d9803307e6eb9ff72d3b",
+        "version" : "1.0.0"
+      }
+    },
+    {
+      "identity" : "pvrcheevoscore",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Provenance-Emu/PVRcheevosCore.git",
+      "state" : {
+        "revision" : "f2940be79e607a1f83aad4026f1f98fdb53aa7e0",
+        "version" : "1.0.0"
+      }
+    },
+    {
       "identity" : "pvsystems",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Provenance-Emu/PVSystems.git",
       "state" : {
-        "revision" : "e27d6fc23686d2d7524f3873cb863fee74229fea",
-        "version" : "1.0.4"
+        "revision" : "e3b941208e044ecd5dfb01d70c4ec5f36205733e",
+        "version" : "1.0.5"
       }
     },
     {
