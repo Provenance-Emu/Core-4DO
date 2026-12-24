@@ -447,9 +447,7 @@
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
 				BD5D5B6479B2918386060990 /* XCRemoteSwiftPackageReference "PVLogging" */,
-				B37C00662BFF6A8D00FEC6AC /* XCLocalSwiftPackageReference "../../PVSupport" */,
-				B37C006B2BFF6BFF00FEC6AC /* XCLocalSwiftPackageReference "../../PVEmulatorCore" */,
-				B30E9ACD2C6FADF100C1431E /* XCLocalSwiftPackageReference "../../PVCoreBridge" */,
+				B30E9ACD2C6FADF100C1431E /* XCRemoteSwiftPackageReference "PVCoreSDK" */,
 			);
 			preferredProjectObjectVersion = 77;
 			projectDirPath = "";
@@ -1143,18 +1141,6 @@
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
-		B30E9ACD2C6FADF100C1431E /* XCLocalSwiftPackageReference "../../PVCoreBridge" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = ../../PVCoreBridge;
-		};
-		B37C00662BFF6A8D00FEC6AC /* XCLocalSwiftPackageReference "../../PVSupport" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = ../../PVSupport;
-		};
-		B37C006B2BFF6BFF00FEC6AC /* XCLocalSwiftPackageReference "../../PVEmulatorCore" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = ../../PVEmulatorCore;
-		};
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCRemoteSwiftPackageReference section */
@@ -1166,20 +1152,30 @@
 				minimumVersion = 1.0.1;
 			};
 		};
+		B30E9ACD2C6FADF100C1431E /* XCRemoteSwiftPackageReference "PVCoreSDK" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Provenance-Emu/PVCoreSDK.git";
+			requirement = {
+				kind = revision;
+				revision = "c8827ef51ee4b3df2b13f8457a27ebc148b11dc3";
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
 		B30E9ACE2C6FADF100C1431E /* PVCoreBridge */ = {
 			isa = XCSwiftPackageProductDependency;
+			package = B30E9ACD2C6FADF100C1431E /* XCRemoteSwiftPackageReference "PVCoreSDK" */;
 			productName = PVCoreBridge;
 		};
 		B37C00672BFF6A8D00FEC6AC /* PVSupport */ = {
 			isa = XCSwiftPackageProductDependency;
+			package = B30E9ACD2C6FADF100C1431E /* XCRemoteSwiftPackageReference "PVCoreSDK" */;
 			productName = PVSupport;
 		};
 		B37C00722BFF730600FEC6AC /* PVEmulatorCore */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = B37C006B2BFF6BFF00FEC6AC /* XCLocalSwiftPackageReference "../../PVEmulatorCore" */;
+			package = B30E9ACD2C6FADF100C1431E /* XCRemoteSwiftPackageReference "PVCoreSDK" */;
 			productName = PVEmulatorCore;
 		};
 		B3AFCF592977A66600A01010 /* PVLogging */ = {
