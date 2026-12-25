@@ -1,5 +1,5 @@
 {
-  "originHash" : "393d1257e446750ab10016d2596c38edb245df6613ce5c90ad0e47fd580bb336",
+  "originHash" : "d802a9f2a945a3cf1ceeeee2ad40f42bd33ec8c475a28a8ea1382fa7aa6465cc",
   "pins" : [
     {
       "identity" : "defaults",
@@ -33,7 +33,7 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Provenance-Emu/PVCoreSDK.git",
       "state" : {
-        "revision" : "c8827ef51ee4b3df2b13f8457a27ebc148b11dc3"
+        "revision" : "7eca88cccf338d531293e2c6fa8662e9ac95f3c0"
       }
     },
     {
