@@ -43,7 +43,7 @@ enum Sources {
 // compile only a stub; their object code comes from FreeDOEngine.
 let environment = ProcessInfo.processInfo.environment
 let engineOnly = environment["PV_4DO_BUILD_ENGINE"] == "1"
-let engineRelease: (tag: String, checksum: String)? = ("engine-1.0.2", "d660f8ed80ec8bb335b1fdf16c269d854f862552d3b0fdf443062331bec17f1e")
+let engineRelease: (tag: String, checksum: String)? = ("engine-1.0.3", "95ae45ecc08f874e8ab1396bcfbd86a7e5e193150bc0c8663b40f8d4dae62106")
 let engineMode = environment["PV_4DO_USE_BINARY"] ?? (engineRelease == nil ? "0" : "release")
 
 let binaryEngine: Target?
