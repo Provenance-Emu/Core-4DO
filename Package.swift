@@ -105,7 +105,7 @@ Target.target(
         .iOS(.v17),
         .tvOS(.v17),
         .watchOS(.v9),
-        .macOS(.v11),
+        .macOS(.v14),
         .macCatalyst(.v17),
         .visionOS(.v1)
     ],
@@ -291,7 +291,7 @@ Target.target(
 
 @MainActor func enginePackage() -> Package { Package(
     name: "FreeDOEngine",
-    platforms: [.iOS(.v17), .tvOS(.v17), .macCatalyst(.v17), .macOS(.v11), .visionOS(.v1)],
+    platforms: [.iOS(.v17), .tvOS(.v17), .macCatalyst(.v17), .macOS(.v14), .visionOS(.v1)],
     products: [.library(name: "FreeDOEngine", type: .static, targets: [freedoTarget.name, cueTarget.name])],
     targets: [freedoTarget, cueTarget],
     cLanguageStandard: .gnu17,
